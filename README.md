@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://kbaijin.github.io/#publications"><img alt="ECCV 2026: 2 papers" src="https://img.shields.io/badge/ECCV%202026-2%20papers-f2c94c?style=flat-square&amp;labelColor=172438"></a>
-  <a href="https://kbaijin.github.io/#terraweave"><img alt="ICLR 2027: 2 submissions under review" src="https://img.shields.io/badge/ICLR%202027-2%20under%20review-1f7a8c?style=flat-square&amp;labelColor=172438"></a>
+  <a href="https://kbaijin.github.io/#eartharena"><img alt="CVPR 2027: 2 submissions" src="https://img.shields.io/badge/CVPR%202027-2%20submissions-1f7a8c?style=flat-square&amp;labelColor=172438"></a>
   <a href="https://kbaijin.github.io/#education"><img alt="2026 National Scholarship" src="https://img.shields.io/badge/2026-National%20Scholarship-b56a2d?style=flat-square&amp;labelColor=172438"></a>
 </p>
 
@@ -54,8 +54,11 @@ I am also a **Research Intern at THUNLP & Qiyuan Lab**, contributing to research
 - **[TerraWeave](https://kbaijin.github.io/#terraweave)** — *ICLR 2027 under review · First author*<br>
   TerraWeave learns policies and reusable skills from verified execution state, enabling more reliable credit assignment in long-horizon Earth-observation workflows.
 
-- **[EarthArena](https://kbaijin.github.io/#eartharena)** — *ICLR 2027 under review · Co-first author*<br>
-  EarthArena evaluates real-world scientific agents beyond answer-only scores, using paper-grounded investigations and rubrics over answers, artifacts, and execution.
+- **[EarthArena](https://kbaijin.github.io/#eartharena)** — *CVPR 2027 submission · Co-first author*<br>
+  A benchmark of 129 executable tasks across 36 Earth-observation studies. Later tasks use artifacts produced by the agent in earlier tasks. Expert-reviewed rubrics assess answers, artifacts, and execution evidence.
+
+- **[GeoCooker](https://kbaijin.github.io/#geocooker)** — *CVPR 2027 submission · First author*<br>
+  A framework for turning remote-sensing model failures into testable changes. EO-UCT tree search uses measured gains and diagnostic feedback from actual training and evaluation to choose which model changes to try next.
 
 <details>
 <summary><strong>Additional work</strong></summary>
