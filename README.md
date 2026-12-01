@@ -1,83 +1,63 @@
-<h1 align="center">Jin Bai <sub>白金</sub></h1>
+# Jin Bai · 白金
 
-<p align="center">
-  <strong>Reliable Visual Intelligence &amp; Scientific AI Agents</strong><br>
-  Geometry-aware vision · Reinforcement &amp; skill learning · Verified evaluation · Earth observation
-</p>
+**Geometry-aware computer vision and AI agents for Earth observation**
 
-<p align="center">
-  <a href="https://kbaijin.github.io/">Homepage</a> ·
-  <a href="https://orcid.org/0009-0006-5652-4403">ORCID</a> ·
-  <a href="mailto:baijin25@mails.ucas.ac.cn">Email</a>
-</p>
+[Academic homepage](https://kbaijin.github.io/) · [Email](mailto:baijin25@mails.ucas.ac.cn) · [ORCID](https://orcid.org/0009-0006-5652-4403)
 
-<p align="center">
-  <a href="https://kbaijin.github.io/#publications"><img alt="ECCV 2026: 2 papers" src="https://img.shields.io/badge/ECCV%202026-2%20papers-f2c94c?style=flat-square&amp;labelColor=172438"></a>
-  <a href="https://kbaijin.github.io/#eartharena"><img alt="CVPR 2027: 2 submissions" src="https://img.shields.io/badge/CVPR%202027-2%20submissions-1f7a8c?style=flat-square&amp;labelColor=172438"></a>
-  <a href="https://kbaijin.github.io/#education"><img alt="2026 National Scholarship" src="https://img.shields.io/badge/2026-National%20Scholarship-b56a2d?style=flat-square&amp;labelColor=172438"></a>
-</p>
+I’m pursuing a master’s in Computer Technology at the [University of Chinese Academy of Sciences (UCAS)](https://www.ucas.ac.cn/), School of Space Exploration. I conduct research at the [CAS Technology and Engineering Center for Space Utilization (CSU)](http://english.csu.cas.cn/) and received the **2026 National Scholarship**.
 
-## About
+As a research intern with THUNLP at Tsinghua University and Qiyuan Lab, I work on remote-sensing foundation models and AI agents.
 
-I am an M.Eng. student in Computer Technology at the [University of Chinese Academy of Sciences (UCAS)](https://www.ucas.ac.cn/), **School of Space Exploration**, and conduct my graduate research at the [Technology and Engineering Center for Space Utilization (CSU)](http://english.csu.cas.cn/), Chinese Academy of Sciences. I received the **2026 National Scholarship**.
-
-My research develops reliable visual intelligence and scientific agents for Earth observation:
-
-- **Visual understanding:** geometry-aware segmentation, foundation models, and thin-structure perception.
-- **Scientific AI agents:** reinforcement learning, reusable skills, verified execution, and rubric-based evaluation.
-
-I am also a **Research Intern at THUNLP & Qiyuan Lab**, contributing to research on AI agents and remote-sensing foundation models. I am seeking a **full-time research internship in Beijing (3–6 months)** focused on AI agents, reinforcement learning, and multimodal models, and I am open to **Fall 2028 Ph.D. opportunities**.
+I’m looking for a **full-time research internship in Beijing (3–6 months)** in AI agents, reinforcement learning, or multimodal models. I’m also exploring **Ph.D. opportunities for fall 2028**.
 
 <details>
-<summary><strong>中文简介</strong></summary>
+<summary>中文简介</summary>
 
-我目前在[中国科学院大学（UCAS）](https://www.ucas.ac.cn/)星际航行学院攻读计算机技术硕士学位，并在[中国科学院空间应用工程与技术中心（CSU）](http://english.csu.cas.cn/)开展研究，获 **2026 年国家奖学金**。我的研究聚焦**可靠视觉智能与科学智能体**：一方面研究几何感知分割、视觉基础模型与细长结构理解，另一方面探索强化学习、可复用技能、可验证执行与 Rubric 评测。目前我也在 **THUNLP 与启元实验室担任科研实习生**，参与智能体和遥感基础模型相关论文研究。
+我在[中国科学院大学（UCAS）](https://www.ucas.ac.cn/)星际航行学院攻读计算机技术硕士（**2026年国家奖学金**），并在[中国科学院空间应用工程与技术中心（CSU）](http://english.csu.cas.cn/)开展研究。我在清华大学 THUNLP 与启元实验室担任科研实习生，研究遥感基础模型与 AI 智能体。
 
-我正在寻找**北京地区 3–6 个月的全职科研实习**，方向包括 AI Agent、强化学习与多模态模型；同时开放交流 **2028 年秋季博士机会**。
+我的研究关注几何感知视觉和地球观测智能体。作为第一作者，我在 [FGOS-Net](https://arxiv.org/abs/2603.28503)（ECCV 2026）中研究如何保留细长结构的连通性，也在 [GeoCooker](https://kbaijin.github.io/#geocooker) 中探索如何用训练实验改进遥感模型。我是 [EarthArena](https://kbaijin.github.io/#eartharena) 的共同第一作者，研究如何依据答案、产物和执行证据评测科学智能体。
+
+我正在寻找**北京地区 3–6 个月的全职科研实习**，方向为 AI 智能体、强化学习或多模态模型。我也在关注 **2028 年秋季入学的博士机会**。
 
 </details>
 
-## Selected Research
+## Selected research
 
-### Visual Understanding
+### Computer vision
 
-- **[FGOS-Net](https://arxiv.org/abs/2603.28503)** — *ECCV 2026 · First author*<br>
-  Thin structures are easily fragmented by conventional state-space scans. FGOS-Net introduces geometry-aligned serialization to preserve structural connectivity with efficient inference.<br>
-  [`Paper`](https://arxiv.org/abs/2603.28503) · [`Code`](https://github.com/kbaijin/FGOS-Net) · [`ECCV`](https://eccv.ecva.net/virtual/2026/poster/5356)
+- **FGOS-Net** · *ECCV 2026 · First author*<br>
+  Aligns the scan order with the geometry of thin structures to keep them connected during segmentation.<br>
+  **[Code](https://github.com/kbaijin/FGOS-Net)** · [arXiv](https://arxiv.org/abs/2603.28503) · [ECCV poster](https://eccv.ecva.net/virtual/2026/poster/5356)
 
-- **[IP-SAM](https://arxiv.org/abs/2603.27250)** — *ECCV 2026 · Second author*<br>
-  Prompt-conditioned segmenters fail when deployment prompts are absent. IP-SAM generates intrinsic prompts for automatic segmentation across camouflage and polyp datasets.<br>
-  [`Paper`](https://arxiv.org/abs/2603.27250) · [`Code`](https://github.com/zhang1huiyao/IP-SAM) · [`ECCV`](https://eccv.ecva.net/virtual/2026/poster/5354)
+- **IP-SAM** · *ECCV 2026 · Second author*<br>
+  Generates prompts internally to segment camouflaged objects and polyps without a user prompt at inference.<br>
+  **[Code](https://github.com/zhang1huiyao/IP-SAM)** · [arXiv](https://arxiv.org/abs/2603.27250) · [ECCV poster](https://eccv.ecva.net/virtual/2026/poster/5354)
 
-### Scientific AI Agents
+### Earth observation agents
 
-- **[TerraWeave](https://kbaijin.github.io/#terraweave)** — *ICLR 2027 under review · First author*<br>
-  TerraWeave learns policies and reusable skills from verified execution state, enabling more reliable credit assignment in long-horizon Earth-observation workflows.
+- **[GeoCooker](https://kbaijin.github.io/#geocooker)** · *Submitted to CVPR 2027 · First author*<br>
+  Uses EO-UCT tree search and training feedback to choose which changes to a remote-sensing model to test next.
 
-- **[EarthArena](https://kbaijin.github.io/#eartharena)** — *CVPR 2027 submission · Co-first author*<br>
-  A benchmark of 129 executable tasks across 36 Earth-observation studies. Later tasks use artifacts produced by the agent in earlier tasks. Expert-reviewed rubrics assess answers, artifacts, and execution evidence.
+- **[EarthArena](https://kbaijin.github.io/#eartharena)** · *Submitted to CVPR 2027 · Co-first author*<br>
+  Benchmarks agents on 129 interdependent tasks from 36 Earth-observation studies, with expert-reviewed rubrics for answers, intermediate artifacts, and execution evidence.
 
-- **[GeoCooker](https://kbaijin.github.io/#geocooker)** — *CVPR 2027 submission · First author*<br>
-  A framework for turning remote-sensing model failures into testable changes. EO-UCT tree search uses measured gains and diagnostic feedback from actual training and evaluation to choose which model changes to try next.
+- **[TerraWeave](https://kbaijin.github.io/#terraweave)** · *Under review at ICLR 2027 · First author*<br>
+  Learns policies and reusable skills from verified tool execution in multi-step Earth-observation workflows.
 
 <details>
-<summary><strong>Additional work</strong></summary>
+<summary>Additional research · Fluxamba and M²F-SAM</summary>
 
-- **[Fluxamba](https://arxiv.org/abs/2601.17288)** — *arXiv 2026 · Under review · First author*<br>
-  Topology-aware anisotropic state-space models for geological lineament segmentation in multi-source remote sensing.
-- **M²F-SAM** — *4th China Space Science Assembly, 2025*<br>
-  Macro–micro feature fusion for high-fidelity lunar lineament segmentation.
+- **[Fluxamba](https://arxiv.org/abs/2601.17288)** · *arXiv 2026 · Under review · First author*<br>
+  Follows the topology of geological lineaments when segmenting them in multisource remote-sensing data.
+- **[M²F-SAM](https://kbaijin.github.io/#publications)** · *4th China Space Science Assembly, 2025*<br>
+  Combines global context and local detail to segment lunar lineaments.
 
 </details>
 
-## Open-Source Project
+## Open source
 
-**[RSMeM](https://github.com/AI9Stars/RSMeM)** · Core contributor<br>
-A knowledge-enhanced remote-sensing agent that plans multi-step geospatial analyses and turns failed attempts into reusable experience. RSMeM received **Second Prize in the Open Source GeoAI Practice Challenge at IEEE APGRSS 2026**.<br>
-[`Code`](https://github.com/AI9Stars/RSMeM) · [`Live Demo`](https://modelscope.cn/studios/wbx929/RSMeM) · [`ACL 2026 Paper`](https://aclanthology.org/2026.acl-long.1519/)
+**RSMeM** · *Core contributor*
 
----
+RSMeM is a remote-sensing agent that runs multi-step geospatial analyses and reuses lessons from failed attempts. The project won **second prize** in the Open Source GeoAI Practice Challenge at IEEE APGRSS 2026.
 
-<p align="center">
-  <em>Research is better when ideas, evidence, and people move forward together.</em>
-</p>
+**[Code](https://github.com/AI9Stars/RSMeM)** · [Live demo](https://modelscope.cn/studios/wbx929/RSMeM) · [ACL 2026 paper](https://aclanthology.org/2026.acl-long.1519/)
