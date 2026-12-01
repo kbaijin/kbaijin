@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="26" viewBox="0 0 161 26" role="img" aria-labelledby="title">
+  <title id="title">ECCV 2026 · First author</title>
+  <rect x=".5" y=".5" width="160" height="25" rx="7" fill="#e7f2f0" stroke="#bdd8d2"/>
+  <g fill="none" stroke="#23655f" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 6.5h5l2.5 2.5v10H9z"/>
+    <path d="M14 6.5V9h2.5M11.2 14.2l1.4 1.4 2.5-2.7"/>
+  </g>
+  <text x="22" y="13.3" dominant-baseline="middle" fill="#174e49" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600">ECCV 2026 · First author</text>
+</svg>
